@@ -1,0 +1,101 @@
+/* Container */
+.todo-container {
+  width: 450px;
+  margin: 80px auto;
+  padding: 40px;
+  background: #7ca89c;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(152, 89, 89, 0.744);
+ font-family: 'Arial', sans-serif;
+}
+
+/* Header */
+.todo-header {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Input and button wrapper */
+.todo-input-wrapper {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* Input Field */
+.todo-input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+.todo-input:focus {
+  border-color: #007bff;
+}
+
+/* Add Button */
+.add-task-button {
+  padding: 8px 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-task-button:hover {
+  background-color: #0056b3;
+}
+
+/* Task List */
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Each Task Item */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f6f6f6;
+  padding: 8px 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.todo-item:hover {
+  background: #e8f0fe;
+}
+
+/* Task Completed */
+.completed .task-text {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Task Text */
+.task-text {
+  cursor: pointer;
+  max-width: 80%;
+}
+
+/* Delete Button */
+.delete-button {
+  padding: 5px 8px;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background-color: #cc0000;
+}
